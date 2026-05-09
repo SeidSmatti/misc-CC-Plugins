@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "misc-cc-plugins",
+  "owner": {
+    "name": "SeidSmatti",
+    "email": "seid.smatti@gmail.com"
+  },
+  "metadata": {
+    "description": "Miscellaneous Claude Code plugins by SeidSmatti — academic LaTeX, and more to come.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "academic-latex",
+      "source": "./plugins/academic-latex",
+      "description": "Academic LaTeX suite — compile, debug, author, verify, multilingual, bibliography, typography, LSP, modernize, TikZ, tables, arXiv prep. Cross-compiler (LuaLaTeX/XeLaTeX/pdfLaTeX). Documentation-grounded: when uncertain, skills delegate to /academic-latex:docs-lookup rather than guess.",
+      "version": "1.0.0",
+      "author": {
+        "name": "SeidSmatti",
+        "email": "seid.smatti@gmail.com"
+      },
+      "homepage": "https://github.com/SeidSmatti/misc-CC-Plugins",
+      "repository": "https://github.com/SeidSmatti/misc-CC-Plugins",
+      "license": "MIT",
+      "keywords": [
+        "latex",
+        "tex",
+        "academic",
+        "bibtex",
+        "biblatex",
+        "polyglossia",
+        "babel",
+        "texlab",
+        "arxiv",
+        "tikz"
+      ]
+    }
+  ]
+}

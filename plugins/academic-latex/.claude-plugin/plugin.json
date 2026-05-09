@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "academic-latex",
+  "version": "1.0.0",
+  "description": "Academic LaTeX suite — compile, debug, author, verify, multilingual, bibliography, typography, LSP, modernize, TikZ, tables, arXiv prep. Cross-compiler (LuaLaTeX/XeLaTeX/pdfLaTeX). Documentation-grounded: when uncertain, skills delegate to /academic-latex:docs-lookup rather than guess.",
+  "author": {
+    "name": "SeidSmatti",
+    "email": "seid.smatti@gmail.com"
+  },
+  "homepage": "https://github.com/SeidSmatti/misc-CC-Plugins",
+  "repository": "https://github.com/SeidSmatti/misc-CC-Plugins",
+  "keywords": ["latex", "tex", "academic", "bibtex", "biblatex", "polyglossia", "babel", "texlab", "arxiv", "tikz"],
+  "license": "MIT",
+  "lspServers": "./.lsp.json"
+}

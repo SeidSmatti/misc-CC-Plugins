@@ -1,0 +1,38 @@
+{
+  "texlab": {
+    "command": "texlab",
+    "extensionToLanguage": {
+      ".tex": "latex",
+      ".ltx": "latex",
+      ".sty": "latex",
+      ".cls": "latex",
+      ".dtx": "latex",
+      ".bib": "bibtex"
+    },
+    "settings": {
+      "texlab": {
+        "build": {
+          "executable": "latexmk",
+          "args": [
+            "-pdf",
+            "-interaction=nonstopmode",
+            "-synctex=1",
+            "-file-line-error",
+            "-halt-on-error",
+            "%f"
+          ],
+          "onSave": false,
+          "forwardSearchAfter": false
+        },
+        "diagnosticsDelay": 300,
+        "chktex": {
+          "onOpenAndSave": false,
+          "onEdit": false
+        }
+      }
+    },
+    "startupTimeout": 10000,
+    "restartOnCrash": true,
+    "maxRestarts": 3
+  }
+}
